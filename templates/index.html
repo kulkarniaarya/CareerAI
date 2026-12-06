@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerAI - Smart Career Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <h2>CareerAI</h2>
+        <a href="/">Home</a>
+    </nav>
+
+    <section class="hero">
+        <span class="tag">AI POWERED CAREER PLATFORM</span>
+        <h1>Build Your Future with AI</h1>
+        <p>Analyze your resume, prepare for interviews and get personalized career guidance.</p>
+    </section>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">📄</div>
+            <h2>AI Resume Analyzer</h2>
+            <p>Analyze your resume, get an estimated score and identify missing skills.</p>
+            <a class="btn" href="/resume">Analyze Resume</a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🤖</div>
+            <h2>AI Career Chatbot</h2>
+            <p>Get intelligent career guidance and personalized learning recommendations.</p>
+            <a class="btn" href="/chat">Start Chat</a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">💼</div>
+            <h2>Interview Preparation</h2>
+            <p>Generate technical and HR interview questions with answers.</p>
+            <a class="btn" href="/interview">Prepare Now</a>
+        </div>
+
+    </div>
+
+    <footer>
+        CareerAI | Developed by Aarya Kulkarni
+    </footer>
+
+</body>
+</html>

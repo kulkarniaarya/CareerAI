@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📄 AI Resume Analyzer</h1>
+
+    <p>Upload your resume and receive AI-powered feedback.</p>
+
+    <form method="POST" enctype="multipart/form-data">
+
+        <label>Upload Resume (PDF)</label>
+
+        <input type="file" name="resume" accept=".pdf" required>
+
+        <p>
+            Maximum file size: 5 MB.
+            Remove sensitive personal information before uploading.
+            Your PDF is sent to Gemini AI for analysis.
+        </p>
+
+        <button type="submit">Analyze Resume</button>
+
+    </form>
+
+    {% if error %}
+        <div class="error">{{ error }}</div>
+    {% endif %}
+
+    {% if result %}
+        <div class="ai-report">
+
+            <h2>AI Analysis Report</h2>
+
+            <div class="formatted-result">
+                {{ result | format_ai | safe }}
+            </div>
+
+        </div>
+    {% endif %}
+
+    <a href="/">← Back to Home</a>
+
+</div>
+
+</body>
+</html>

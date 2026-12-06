@@ -1,0 +1,755 @@
+/* =====================================
+   CareerAI - Complete Website Design
+===================================== */
+
+:root {
+    --green: #4ade80;
+    --purple: #c084fc;
+    --yellow: #facc15;
+    --red: #fb7185;
+    --gold: #fde68a;
+    --text: #e5e7eb;
+    --muted: #a3a3a3;
+    --dark: #171717;
+    --panel: #262626;
+    --border: #404040;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #121212,
+        #1c1c1c,
+        #262626
+    );
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.7;
+}
+
+
+/* Navigation Bar */
+
+nav,
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #171717;
+    border-bottom: 1px solid var(--border);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo,
+.brand {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--green);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a,
+.navbar a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover,
+.navbar a:hover {
+    color: var(--green);
+}
+
+
+/* Home Page */
+
+.hero {
+    text-align: center;
+    padding: 90px 20px 65px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #d4d4d4;
+    max-width: 700px;
+    margin: auto;
+}
+
+.hero-tag,
+.tag,
+.tagline,
+.eyebrow {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+
+/* Feature Cards */
+
+.cards,
+.features,
+.card-container,
+.feature-grid {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px 6% 70px;
+}
+
+.card,
+.feature-card {
+    flex: 1 1 280px;
+    max-width: 380px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s ease;
+}
+
+.card:hover,
+.feature-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--green);
+    box-shadow: 0 10px 30px
+        rgba(74, 222, 128, 0.12);
+}
+
+.card h2,
+.card h3,
+.feature-card h2,
+.feature-card h3 {
+    color: #ffffff;
+    font-size: 23px;
+    margin: 15px 0;
+}
+
+.card p,
+.feature-card p {
+    color: #d4d4d4;
+    font-size: 15px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+    flex-grow: 1;
+}
+
+.card-icon,
+.feature-icon,
+.icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+
+/* Main Page Container */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 35px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    box-shadow: 0 10px 35px
+        rgba(0, 0, 0, 0.25);
+}
+
+
+/* AI Resume Analyzer - Green */
+
+.container > h1 {
+    color: var(--green);
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.container > p {
+    color: #d4d4d4;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+
+/* Forms and Input Fields */
+
+form {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    color: #f5f5f5;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 15px;
+    background: var(--dark);
+    border: 1px solid #525252;
+    border-radius: 10px;
+    color: #f5f5f5;
+    font-family: inherit;
+    font-size: 16px;
+    margin-bottom: 20px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 10px
+        rgba(74, 222, 128, 0.15);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--muted);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+input[type="file"] {
+    padding: 20px;
+    border: 2px dashed #737373;
+    cursor: pointer;
+}
+
+input[type="file"]::file-selector-button {
+    padding: 10px 16px;
+    background: #404040;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+form p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+/* Green Buttons */
+
+button,
+.btn,
+.button,
+.card a,
+.feature-card a {
+    display: inline-block;
+    background: linear-gradient(
+        135deg,
+        #166534,
+        #15803d
+    );
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 25px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover,
+.btn:hover,
+.button:hover,
+.card a:hover,
+.feature-card a:hover {
+    background: #166534;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px
+        rgba(74, 222, 128, 0.2);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.card .btn,
+.feature-card .btn {
+    width: 100%;
+}
+
+
+/* AI Report - Yellow Both Side Borders */
+
+.ai-report {
+    margin-top: 35px;
+    margin-bottom: 35px;
+    padding: 35px;
+    background: #171717;
+
+    border-left: 4px solid #facc15;
+    border-right: 4px solid #facc15;
+
+    border-radius: 16px;
+    box-shadow: 0 8px 25px
+        rgba(0, 0, 0, 0.2);
+}
+
+
+/* AI Analysis Report - Purple */
+
+.ai-report > h2 {
+    color: var(--purple);
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+
+/* AI Response Text */
+
+.formatted-result {
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.9;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+
+/* Main Headings - Rose Red */
+
+.formatted-result h1,
+.formatted-result h2,
+.formatted-result h3,
+.formatted-result h4,
+.formatted-result h5,
+.formatted-result h6 {
+    display: block;
+    color: var(--red);
+    font-size: 23px;
+    font-weight: 800;
+
+    margin-top: 42px;
+    margin-bottom: 18px;
+
+    padding-bottom: 0;
+    border: none;
+    letter-spacing: 0.3px;
+    line-height: 1.5;
+}
+
+.formatted-result h1 strong,
+.formatted-result h2 strong,
+.formatted-result h3 strong,
+.formatted-result h4 strong,
+.formatted-result h5 strong,
+.formatted-result h6 strong {
+    color: inherit;
+}
+
+
+/* Subheadings - Light Golden */
+
+.formatted-result strong,
+.formatted-result b {
+    color: var(--gold);
+    font-weight: 700;
+}
+
+
+/* Paragraphs */
+
+.formatted-result p {
+    color: var(--text);
+    margin-top: 12px;
+    margin-bottom: 20px;
+    line-height: 1.9;
+}
+
+
+/* Bullet Points and Numbered Lists */
+
+.formatted-result ul,
+.formatted-result ol {
+    padding-left: 28px;
+    margin-top: 15px;
+    margin-bottom: 38px;
+}
+
+.formatted-result ul {
+    list-style-type: disc;
+}
+
+.formatted-result ol {
+    list-style-type: decimal;
+}
+
+.formatted-result li {
+    color: var(--text);
+    margin-bottom: 12px;
+    padding-left: 5px;
+    line-height: 1.9;
+}
+
+.formatted-result li::marker {
+    color: var(--yellow);
+}
+
+.formatted-result li strong,
+.formatted-result li b {
+    color: var(--gold);
+}
+
+
+/* Extra Spacing Between Sections */
+
+.formatted-result ul + h1,
+.formatted-result ul + h2,
+.formatted-result ul + h3,
+.formatted-result ul + h4,
+.formatted-result ol + h1,
+.formatted-result ol + h2,
+.formatted-result ol + h3,
+.formatted-result ol + h4 {
+    margin-top: 45px;
+}
+
+
+/* Remove Horizontal Lines */
+
+.formatted-result hr {
+    display: none;
+}
+
+
+/* Notes */
+
+.formatted-result em {
+    color: var(--muted);
+}
+
+.formatted-result blockquote {
+    background: #262626;
+    border-left: 3px solid var(--yellow);
+    padding: 15px 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    color: var(--text);
+}
+
+
+/* Code Formatting */
+
+.formatted-result pre {
+    background: #101010;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    overflow-x: auto;
+    white-space: pre;
+}
+
+.formatted-result code {
+    font-family: Consolas, monospace;
+    color: #86efac;
+    font-size: 14px;
+}
+
+
+/* Table Formatting */
+
+.formatted-result table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    display: block;
+    overflow-x: auto;
+}
+
+.formatted-result th {
+    background: #262626;
+    color: var(--gold);
+    font-weight: 700;
+}
+
+.formatted-result th,
+.formatted-result td {
+    border: 1px solid var(--border);
+    padding: 12px;
+    text-align: left;
+}
+
+
+/* Resume Score */
+
+.score-box {
+    background: #171717;
+    border: 1px solid var(--yellow);
+    border-radius: 15px;
+    padding: 25px;
+    margin: 25px 0;
+    text-align: center;
+}
+
+.score-value {
+    color: var(--green);
+    font-size: 42px;
+    font-weight: 800;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #404040;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #22c55e,
+        #4ade80
+    );
+    border-radius: 20px;
+    transition: width 0.6s ease;
+}
+
+
+/* Error Messages */
+
+.error,
+.error-message {
+    color: #fecaca;
+    background: rgba(127, 29, 29, 0.6);
+    border: 1px solid #ef4444;
+    padding: 16px 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.success {
+    color: #86efac;
+    background: rgba(20, 83, 45, 0.6);
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+
+/* Back to Home */
+
+.container > a,
+.back-link {
+    display: inline-block;
+    color: var(--green);
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+.container > a:hover,
+.back-link:hover {
+    color: #86efac;
+    text-decoration: underline;
+}
+
+
+/* Loading Animation */
+
+.loader {
+    width: 35px;
+    height: 35px;
+    border: 4px solid #404040;
+    border-top-color: var(--green);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin: 20px auto;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* Footer */
+
+footer,
+.footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: #171717;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #525252;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #15803d;
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 60px 20px 35px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .container {
+        width: 95%;
+        padding: 20px;
+        margin: 25px auto;
+    }
+
+    .container > h1 {
+        font-size: 27px;
+    }
+
+    .cards,
+    .features,
+    .card-container,
+    .feature-grid {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .card,
+    .feature-card {
+        width: 100%;
+        max-width: 100%;
+        flex: auto;
+    }
+
+    .ai-report {
+        padding: 20px;
+    }
+
+    .ai-report > h2 {
+        font-size: 23px;
+    }
+
+    .formatted-result {
+        font-size: 15px;
+    }
+
+    .formatted-result h1,
+    .formatted-result h2,
+    .formatted-result h3,
+    .formatted-result h4,
+    .formatted-result h5,
+    .formatted-result h6 {
+        font-size: 19px;
+        margin-top: 35px;
+    }
+
+    button,
+    .btn {
+        width: 100%;
+    }
+
+    nav,
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+}
+
+/* Blue Side Borders */
+
+.ai-report {
+    border-left: 4px solid #38bdf8 !important;
+    border-right: 4px solid #38bdf8 !important;
+}
+
+/* Yellow Bullet Points */
+
+.formatted-result li::marker {
+    color: #facc15 !important;
+}

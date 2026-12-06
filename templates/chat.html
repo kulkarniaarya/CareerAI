@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Career Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🤖 AI Career Chatbot</h1>
+
+    <p>Get personalized career guidance from AI.</p>
+
+    <form method="POST">
+
+        <textarea name="message"
+            placeholder="Ask your career-related question..."
+            rows="5" required>{{ message }}</textarea>
+
+        <button type="submit">Ask AI</button>
+
+    </form>
+
+    {% if error %}
+        <div class="error">{{ error }}</div>
+    {% endif %}
+
+    {% if result %}
+        <div class="ai-report">
+
+            <h2>AI Career Guidance</h2>
+
+            <div class="formatted-result">
+                {{ result | format_ai | safe }}
+            </div>
+
+        </div>
+    {% endif %}
+
+    <a href="/">← Back to Home</a>
+
+</div>
+
+</body>
+</html>
