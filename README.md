@@ -120,3 +120,11 @@ Engineering Graduate | AI & Web Development Enthusiast
 ## Disclaimer
 
 AI-generated career recommendations are intended for informational and educational purposes.
+
+## Live Demo
+
+Access the live CareerAI application here:
+
+[Launch CareerAI](https://careerai-web.onrender.com)
+
+Hosted on Render Cloud Platform.
